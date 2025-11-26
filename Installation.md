@@ -19,7 +19,13 @@ Before installing, ensure you have the following dependencies:
 Run the following command in your terminal:
 
 ```bash
-curl -sL https://raw.githubusercontent.com/Lionportal1/minemanage/v1.4/install.sh | bash
+curl -sL https://raw.githubusercontent.com/Lionportal1/minemanage/main/install.sh | bash
+```
+
+### Development Build
+To install the latest unstable code from the `main` branch, use the `--dev` flag:
+```bash
+curl -sL https://raw.githubusercontent.com/Lionportal1/minemanage/main/install.sh | bash -s -- --dev
 ```
 
 This will:
