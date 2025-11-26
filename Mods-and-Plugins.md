@@ -10,6 +10,7 @@ MineManage integrates directly with **Modrinth** to let you search and install c
 ```bash
 minemanage mods search "sodium"
 ```
+This will list available mods matching your query.
 
 ### Install
 You can install by Slug (ID) or URL.
@@ -31,6 +32,7 @@ minemanage mods remove sodium
 ```bash
 minemanage plugins search "essentials"
 ```
+This will list available plugins matching your query.
 
 ### Install
 ```bash
