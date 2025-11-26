@@ -19,7 +19,7 @@ Before installing, ensure you have the following dependencies:
 Run the following command in your terminal:
 
 ```bash
-curl -sL https://raw.githubusercontent.com/Lionportal1/minemanage/v1.1.0/install.sh | bash
+curl -sL https://raw.githubusercontent.com/Lionportal1/minemanage/v1.2/install.sh | bash
 ```
 
 This will:
@@ -35,7 +35,10 @@ This will:
     git clone https://github.com/Lionportal1/minemanage.git
     cd minemanage
     ```
-2.  Install dependencies (if any are added in `requirements.txt`, currently standard library only).
+2.  Install dependencies:
+    ```bash
+    pip install -r requirements.txt
+    ```
 3.  Run the manager directly:
     ```bash
     python3 manager.py dashboard
