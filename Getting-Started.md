@@ -28,7 +28,7 @@ minemanage start
 
 Or press `[S]tart` in the dashboard.
 
-*   **Note**: The server starts in the **background** (detached) by default.
+*   **Note**: The first launch may take a while as it downloads the server jar and generates files.
 *   **EULA**: MineManage automatically accepts the EULA for you.
 
 ## 3. Access the Console

@@ -37,7 +37,13 @@ The dashboard is divided into several sections:
 *   **[I]nstances**: Create, switch, delete, or import instances.
 
 ### 5. System & Network
-*   **[N]etwork**: View IP, set port, or attempt UPnP port mapping.
+View system resource usage (CPU/RAM) and manage network settings like UPnP port forwarding.
+
+### 6. Admin / Settings
+Manage MineManage itself:
+-   **Change Admin Password**: Update the password used to access the dashboard.
+-   **Edit Global Config**: Change settings like the Java path or login delay.
+-   **Reset Admin Password**: Remove the dashboard password (use with caution).
 
 ## Tips
 *   **Live Stats**: The top of the dashboard shows CPU usage, RAM usage, and Player Count in real-time.

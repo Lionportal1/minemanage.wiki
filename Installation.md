@@ -14,25 +14,29 @@ Before installing, ensure you have the following dependencies:
     *   macOS: Pre-installed (usually).
     *   Linux: `sudo apt install screen` (Debian/Ubuntu) or equivalent.
 
-## Automatic Installation (Recommended)
+## Automatic Installation
 
 Run the following command in your terminal:
 
 ```bash
-curl -sL https://raw.githubusercontent.com/Lionportal1/minemanage/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/Lionportal1/minemanage/v1.5/install.sh | bash
 ```
+
+This will:
+1.  Check for required dependencies (`python3`, `java`, `screen`).
+2.  Offer to install missing dependencies using `sudo` (supports apt, dnf, pacman).
+3.  Create a private Python virtual environment (`venv`) to avoid system conflicts.
+4.  Install MineManage to `~/.minemanage`.
+5.  Add the `minemanage` command to your PATH.
+
+> [!NOTE]
+> The installer will refuse to run as root/sudo to protect your file permissions. It will ask for sudo password only if it needs to install dependencies.
 
 ### Development Build
 To install the latest unstable code from the `main` branch, use the `--dev` flag:
 ```bash
 curl -sL https://raw.githubusercontent.com/Lionportal1/minemanage/main/install.sh | bash -s -- --dev
 ```
-
-This will:
-1.  Create a `~/.minemanage` directory.
-2.  Download the latest version of `manager.py`.
-3.  Create a wrapper script in `~/.local/bin`.
-4.  Prompt you to add `~/.local/bin` to your PATH if needed.
 
 ## Manual Installation
 

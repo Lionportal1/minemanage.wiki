@@ -2,9 +2,14 @@
 
 MineManage uses two levels of configuration: **Global** and **Instance**.
 
-## Global Configuration (`config.json`)
+## Global Configuration
 
-Located in `~/.minemanage/config.json`. Controls settings that apply to the launcher itself.
+MineManage uses a `config.json` file located in `~/.minemanage/config.json`.
+
+> [!TIP]
+> You can now edit most of these settings directly from the Dashboard under **[6] Admin / Settings**.
+
+### Global Settings that apply to the launcher itself.
 
 | Key | Description | Default |
 | :--- | :--- | :--- |

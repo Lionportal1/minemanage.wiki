@@ -29,6 +29,7 @@ source ~/.zshrc
 **Issue**: `Permission denied` errors.
 **Solution**: MineManage is designed to run as your user, NOT root.
 *   Do **NOT** run with `sudo`.
+*   The installer now creates a virtual environment in `~/.minemanage/venv`. Ensure you are using the wrapper script `minemanage` or the venv python.
 *   If you previously ran with sudo, fix permissions:
     ```bash
     sudo chown -R $USER:$USER ~/.minemanage

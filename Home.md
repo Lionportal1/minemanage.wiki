@@ -9,8 +9,9 @@
 *   **Mod & Plugin Manager**: Search and install mods and plugins directly from Modrinth.
 *   **Modpack Support**: Import `.mrpack` modpacks or install them from Modrinth.
 *   **Interactive Dashboard**: A beautiful TUI (Text User Interface) for managing your server.
+*   **Admin Tools**: Built-in admin menu for password management and configuration.
 *   **Automated Backups**: Create and restore backups with ease.
-*   **Security**: Runs without `sudo`, uses secure password hashing, and manages permissions.
+*   **Security**: Runs as a standard user (non-root) with password protection and virtual environment isolation.
 
 ## Quick Links
 
